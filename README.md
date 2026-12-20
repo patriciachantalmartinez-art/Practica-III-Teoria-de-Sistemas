@@ -1,2 +1,1 @@
-# Practica-III-Teoria-de-Sistemas
-Gestión de salones de actos y aulas para jornadas y congresos médicos de un hospital.
+TS_Practica III_Patricia.Chantal.Martinez
